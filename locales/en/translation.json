@@ -87,7 +87,7 @@
 			}
 		},
 		"socials": {
-			"title": "Follow us",
+			"title": "Socials",
 			"networks": {
 				"discord": "Discord",
 				"telegram": "Telegram",
@@ -114,8 +114,8 @@
 			}
 		},
 		"wipeBlock": {
-			"title": "Blueprint wipe",
-			"description": "Blueprints that are temporarily unavailable after a wipe",
+			"title": "Locked items",
+			"description": "Items that are temporarily locked after a wipe",
 			"unlocked": "Unlocked",
 			"lockedUntil": "Locked",
 			"noDate": "No wipe date",
@@ -174,7 +174,7 @@
 				"mythic": "Mythic"
 			},
 			"privilege": {
-				"bonuses": "Bonuses",
+				"bonuses": "Kit bonuses",
 				"kits": "Kits"
 			},
 			"kits": {
