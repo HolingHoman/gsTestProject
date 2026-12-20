@@ -21,6 +21,10 @@
 		"text": "We use cookies",
 		"button": "OK"
 	},
+	"notifications": {
+		"defaultTitle": "Notification",
+		"close": "Close"
+	},
 	"сopyright": {
 		"text": "The site was created in the system"
 	},
@@ -71,6 +75,56 @@
 			"inQueue": "In Queue:",
 			"serversIsEmpty": "No servers"
 		},
+		"common": {
+			"close": "Close"
+		},
+		"time": {
+			"units": {
+				"days": "{{value}}d",
+				"hours": "{{value}}h",
+				"minutes": "{{value}}m",
+				"seconds": "{{value}}s"
+			}
+		},
+		"socials": {
+			"title": "Follow us",
+			"networks": {
+				"discord": "Discord",
+				"telegram": "Telegram",
+				"vk": "VK",
+				"youtube": "YouTube",
+				"twitter": "Twitter",
+				"tiktok": "TikTok",
+				"twitch": "Twitch",
+				"instagram": "Instagram"
+			},
+			"membersOnline": "{{online}} online",
+			"membersTotal": "{{total}} members"
+		},
+		"wipes": {
+			"title": "Wipes",
+			"nextWipe": "Time until next wipe",
+			"prevMonth": "Previous month",
+			"nextMonth": "Next month",
+			"types": {
+				"globalWipe": "Global wipe",
+				"bdWipe": "Blueprint wipe",
+				"resourceWipe": "Resource wipe",
+				"mapWipe": "Map wipe"
+			}
+		},
+		"wipeBlock": {
+			"title": "Blueprint wipe",
+			"description": "Blueprints that are temporarily unavailable after a wipe",
+			"unlocked": "Unlocked",
+			"lockedUntil": "Locked",
+			"noDate": "No wipe date"
+		},
+		"bonuses": {
+			"title": "Top-up bonuses",
+			"from": "From",
+			"stackable": "Stackable"
+		},
 		"errors": {
 			"getWidgetsError": "An error occurred while retrieving widgets. Please try again later or contact the administrator. (Error: {{error}} )",
 			"getMonitoringError": "An error occurred while receiving monitoring. Please try again later or contact the administrator. (Error: {{error}} )"
@@ -78,7 +132,7 @@
 	},
 	"shop": {
 		"needAuth": "Authentication required",
-		"title": "Shop",
+		"title": "Item shop",
 		"seo": {
 			"title": "{{shopName}} - Store",
 			"description": "The in-game store of project {{shopName}} for game {{gameName}}. Join us and play the best {{gameName}} game project!"
@@ -106,12 +160,40 @@
 			"giveText": "To claim your item, enter the command /store in the chat",
 			"get": "Get",
 			"close": "Close",
+			"badges": {
+				"bestsellet": "Best seller",
+				"new": "New"
+			},
+			"rarities": {
+				"common": "Common",
+				"uncommon": "Uncommon",
+				"rare": "Rare",
+				"epic": "Epic",
+				"legendary": "Legendary",
+				"mythic": "Mythic"
+			},
+			"privilege": {
+				"bonuses": "Bonuses",
+				"kits": "Kits"
+			},
+			"kits": {
+				"cooldown": "Cooldown: {{time}}",
+				"oncePerWipe": "Once per wipe",
+				"units": {
+					"days": "{{value}}d",
+					"hours": "{{value}}h",
+					"minutes": "{{value}}m",
+					"seconds": "{{value}}s"
+				}
+			},
 			"errors": {
 				"getProductsError": "An error occurred while retrieving products. Please try again later or contact the administrator. (Error: {{error}})",
 				"purchaseError": "An error occurred while purchasing the product. Please try again later or contact the administrator. (Error: {{error}})",
 				"noServerError": "Please select a server before making a purchase",
 				"noActionError": "Please select an action before making a purchase"
-			}
+			},
+			"buy": "Buy",
+			"items": "items"
 		}
 	},
 	"profile": {
@@ -152,7 +234,9 @@
 		"errors": {
 			"findPromocodeProductError": "Failed to find product with the promocode. Please contact the administrator",
 			"usePromocodeError": "An error occurred while using the promocode. Please try again later or contact the administrator. (Error: {{error}})"
-		}
+		},
+		"cabinetTitle": "Personal cabinet",
+		"cabinetNote": "Player profile"
 	},
 	"profileBasket": {
 		"mainTitle": "Cart",
@@ -211,7 +295,8 @@
 			"agreement": "User Agreement",
 			"privacy": "Privacy Policy",
 			"mail": "help@gamestores.ru"
-		}
+		},
+		"createdIn": "Site created with"
 	},
 	"customPage": {
 		"seo": {

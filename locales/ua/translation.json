@@ -21,6 +21,10 @@
 		"text": "Ми використовуємо файли cookie",
 		"button": "OK"
 	},
+	"notifications": {
+		"defaultTitle": "Повідомлення",
+		"close": "Закрити"
+	},
 	"сopyright": {
 		"text": "Сайт був створений у системі"
 	},
@@ -71,6 +75,56 @@
 			"inQueue": "В черзі:",
 			"serversIsEmpty": "Серверів немає"
 		},
+		"common": {
+			"close": "Закрити"
+		},
+		"time": {
+			"units": {
+				"days": "{{value}} д",
+				"hours": "{{value}} год",
+				"minutes": "{{value}} хв",
+				"seconds": "{{value}} с"
+			}
+		},
+		"socials": {
+			"title": "Ми в соцмережах",
+			"networks": {
+				"discord": "Discord",
+				"telegram": "Telegram",
+				"vk": "ВКонтакте",
+				"youtube": "YouTube",
+				"twitter": "Twitter",
+				"tiktok": "TikTok",
+				"twitch": "Twitch",
+				"instagram": "Instagram"
+			},
+			"membersOnline": "{{online}} онлайн",
+			"membersTotal": "{{total}} учасників"
+		},
+		"wipes": {
+			"title": "Вайпи",
+			"nextWipe": "До наступного вайпу",
+			"prevMonth": "Попередній місяць",
+			"nextMonth": "Наступний місяць",
+			"types": {
+				"globalWipe": "Глобальний вайп",
+				"bdWipe": "Вайп креслень",
+				"resourceWipe": "Вайп ресурсів",
+				"mapWipe": "Вайп карти"
+			}
+		},
+		"wipeBlock": {
+			"title": "Вайп креслень",
+			"description": "Креслення, які тимчасово недоступні після вайпу",
+			"unlocked": "Розблоковано",
+			"lockedUntil": "Заблоковано",
+			"noDate": "Немає даних про вайп"
+		},
+		"bonuses": {
+			"title": "Бонуси при поповненні",
+			"from": "Від",
+			"stackable": "Сумарний"
+		},
 		"errors": {
 			"getWidgetsError": "Під час отримання віджетів виникла помилка. Будь ласка, спробуйте пізніше або зверніться до адміністратора. (Помилка: {{error}})",
 			"getMonitoringError": "Під час отримання моніторингу виникла помилка. Будь ласка, спробуйте пізніше або зверніться до адміністратора. (Помилка: {{error}})"
@@ -78,7 +132,7 @@
 	},
 	"shop": {
 		"needAuth": "Потрібна автентифікація",
-		"title": "Магазин",
+		"title": "Магазин товарів",
 		"seo": {
 			"title": "{{shopName}} - Магазин",
 			"description": "Ігровий магазин проекту {{shopName}} для гри {{gameName}}. Приєднуйтесь до нас і грайте в найкращий проект гри {{gameName}}!"
@@ -106,12 +160,40 @@
 			"giveText": "Для отримання свого товару введіть команду /store в чат",
 			"get": "Отримати",
 			"close": "Закрити",
+			"badges": {
+				"bestsellet": "Хіт продажів",
+				"new": "Новинка"
+			},
+			"rarities": {
+				"common": "Звичайний",
+				"uncommon": "Незвичайний",
+				"rare": "Рідкісний",
+				"epic": "Епічний",
+				"legendary": "Легендарний",
+				"mythic": "Міфічний"
+			},
+			"privilege": {
+				"bonuses": "Бонуси",
+				"kits": "Набори"
+			},
+			"kits": {
+				"cooldown": "Перезарядка: {{time}}",
+				"oncePerWipe": "1 раз за вайп",
+				"units": {
+					"days": "{{value}} д",
+					"hours": "{{value}} год",
+					"minutes": "{{value}} хв",
+					"seconds": "{{value}} с"
+				}
+			},
 			"errors": {
 				"getProductsError": "Під час отримання товарів виникла помилка. Будь ласка, спробуйте пізніше або зверніться до адміністратора. (Помилка: {{error}})",
 				"purchaseError": "Під час покупки товару виникла помилка. Будь ласка, спробуйте пізніше або зверніться до адміністратора. (Помилка: {{error}})",
 				"noServerError": "Будь ласка, виберіть сервер перед покупкою",
 				"noActionError": "Будь ласка, виберіть дію перед покупкою"
-			}
+			},
+			"buy": "Купити",
+			"items": "предметів"
 		}
 	},
 	"profile": {
@@ -152,7 +234,9 @@
 		"errors": {
 			"findPromocodeProductError": "Не вдалося знайти товар з промокодом. Будь ласка, зв'яжіться з адміністратором",
 			"usePromocodeError": "Під час використання промокоду виникла помилка. Будь ласка, спробуйте пізніше або зверніться до адміністратора. (Помилка: {{error}})"
-		}
+		},
+		"cabinetTitle": "Особистий кабінет",
+		"cabinetNote": "Профіль гравця"
 	},
 	"profileBasket": {
 		"mainTitle": "Кошик",
@@ -211,7 +295,8 @@
 			"agreement": "Угода Користувача",
 			"privacy": "Політика Конфіденційності",
 			"mail": "help@gamestores.ru"
-		}
+		},
+		"createdIn": "Сайт створено в системі"
 	},
 	"customPage": {
 		"seo": {

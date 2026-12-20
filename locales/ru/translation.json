@@ -21,6 +21,10 @@
 		"text": "Мы используем cookie",
 		"button": "Ок"
 	},
+	"notifications": {
+		"defaultTitle": "Уведомление",
+		"close": "Закрыть"
+	},
 	"сopyright": {
 		"text": "Сайт создан в системе"
 	},
@@ -71,6 +75,56 @@
 			"inQueue": "В очереди:",
 			"serversIsEmpty": "Серверов нет"
 		},
+		"common": {
+			"close": "Закрыть"
+		},
+		"time": {
+			"units": {
+				"days": "{{value}} д",
+				"hours": "{{value}} ч",
+				"minutes": "{{value}} мин",
+				"seconds": "{{value}} с"
+			}
+		},
+		"socials": {
+			"title": "Мы в соцсетях",
+			"networks": {
+				"discord": "Discord",
+				"telegram": "Telegram",
+				"vk": "ВКонтакте",
+				"youtube": "YouTube",
+				"twitter": "Twitter",
+				"tiktok": "TikTok",
+				"twitch": "Twitch",
+				"instagram": "Instagram"
+			},
+			"membersOnline": "{{online}} онлайн",
+			"membersTotal": "{{total}} участников"
+		},
+		"wipes": {
+			"title": "Вайпы",
+			"nextWipe": "До следующего вайпа",
+			"prevMonth": "Предыдущий месяц",
+			"nextMonth": "Следующий месяц",
+			"types": {
+				"globalWipe": "Глобальный вайп",
+				"bdWipe": "Вайп чертежей",
+				"resourceWipe": "Вайп ресурсов",
+				"mapWipe": "Вайп карты"
+			}
+		},
+		"wipeBlock": {
+			"title": "Вайп чертежей",
+			"description": "Чертежи, которые временно недоступны после вайпа",
+			"unlocked": "Разблокировано",
+			"lockedUntil": "Заблокировано",
+			"noDate": "Нет данных о вайпе"
+		},
+		"bonuses": {
+			"title": "Бонусы при пополнении",
+			"from": "От",
+			"stackable": "Суммируется"
+		},
 		"errors": {
 			"getWidgetsError": "Произошла ошибка при получении виджетов. Попробуйте позже или сообщите администратору. (Ошибка: {{error}} )",
 			"getMonitoringError": "Произошла ошибка при получении мониторинга. Попробуйте позже или сообщите администратору. (Ошибка: {{error}} )"
@@ -78,7 +132,7 @@
 	},
 	"shop": {
 		"needAuth": "Необходима авторизация",
-		"title": "Магазин",
+		"title": "Магазин товаров",
 		"seo": {
 			"title": "{{shopName}} - Магазин",
 			"description": "Магазин внутриигровых товаров проекта {{shopName}} по игре {{gameName}}. Присоединяйся к нам и играй на лучшем проекте игры {{gameName}}!"
@@ -106,12 +160,40 @@
 			"giveText": "Чтобы забрать товар, введите команду /store в чат",
 			"get": "Получить",
 			"close": "Закрыть",
+			"badges": {
+				"bestsellet": "Хит продаж",
+				"new": "Новинка"
+			},
+			"rarities": {
+				"common": "Обычный",
+				"uncommon": "Необычный",
+				"rare": "Редкий",
+				"epic": "Эпический",
+				"legendary": "Легендарный",
+				"mythic": "Мифический"
+			},
+			"privilege": {
+				"bonuses": "Бонусы",
+				"kits": "Наборы"
+			},
+			"kits": {
+				"cooldown": "Перезарядка: {{time}}",
+				"oncePerWipe": "1 раз за вайп",
+				"units": {
+					"days": "{{value}} д",
+					"hours": "{{value}} ч",
+					"minutes": "{{value}} мин",
+					"seconds": "{{value}} с"
+				}
+			},
 			"errors": {
 				"getProductsError": "Произошла ошибка при получении продуктов. Попробуйте позже или сообщите администратору. (Ошибка: {{error}} )",
 				"purchaseError": "Произошла ошибка при покупке товара. Попробуйте позже или сообщите администратору. (Ошибка: {{error}} )",
 				"noServerError": "Выберите сервер перед покупкой",
 				"noActionError": "Выберите действие перед покупкой"
-			}
+			},
+			"buy": "Купить",
+			"items": "предметов"
 		}
 	},
 	"profile": {
@@ -152,7 +234,9 @@
 		"errors": {
 			"findPromocodeProductError": "Не удалось найти товар по промокоду. Сообщите администратору",
 			"usePromocodeError": "Произошла ошибка при использовании промокода. Попробуйте позже или сообщите администратору. (Ошибка: {{error}} )"
-		}
+		},
+		"cabinetTitle": "Личный кабинет",
+		"cabinetNote": "Профиль игрока"
 	},
 	"profileBasket": {
 		"mainTitle": "Корзина",
@@ -211,7 +295,8 @@
 			"agreement": "Пользовательское соглашение",
 			"privacy": "Политика конфиденциальности",
 			"mail": "help@gamestores.ru"
-		}
+		},
+		"createdIn": "Сайт создан в системе"
 	},
 	"customPage": {
 		"seo": {
