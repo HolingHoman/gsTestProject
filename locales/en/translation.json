@@ -118,7 +118,8 @@
 			"description": "Blueprints that are temporarily unavailable after a wipe",
 			"unlocked": "Unlocked",
 			"lockedUntil": "Locked",
-			"noDate": "No wipe date"
+			"noDate": "No wipe date",
+			"more": "Details"
 		},
 		"bonuses": {
 			"title": "Top-up bonuses",
